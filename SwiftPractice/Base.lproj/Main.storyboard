@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24765" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="Nal-gF-NAn">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="25098" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="Nal-gF-NAn">
     <device id="retina6_12" orientation="portrait" appearance="light"/>
     <dependencies>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24743"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="25073"/>
         <capability name="Safe area layout guides" minToolsVersion="9.0"/>
         <capability name="System colors in document resources" minToolsVersion="11.0"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
@@ -16,69 +16,170 @@
                         <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
-                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="16" translatesAutoresizingMaskIntoConstraints="NO" id="home-stack">
-                                <rect key="frame" x="24" y="354" width="345" height="248"/>
+                            <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="home-scroll">
+                                <rect key="frame" x="0.0" y="172" width="393" height="612"/>
                                 <subviews>
-                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="2bp-zr-M2k">
-                                        <rect key="frame" x="0.0" y="0.0" width="345" height="50"/>
-                                        <constraints>
-                                            <constraint firstAttribute="height" constant="50" id="home-h1"/>
-                                        </constraints>
-                                        <state key="normal" title="Button"/>
-                                        <buttonConfiguration key="configuration" style="filled" title="Class &amp; Struct"/>
-                                        <connections>
-                                            <segue destination="BYZ-38-t0r" kind="show" id="ka9-ST-au4"/>
-                                        </connections>
-                                    </button>
-                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="b3t-wX-mET">
-                                        <rect key="frame" x="0.0" y="66" width="345" height="50"/>
-                                        <constraints>
-                                            <constraint firstAttribute="height" constant="50" id="home-h2"/>
-                                        </constraints>
-                                        <state key="normal" title="Button"/>
-                                        <buttonConfiguration key="configuration" style="filled" title="ARC"/>
-                                        <connections>
-                                            <segue destination="hNs-xf-2va" kind="show" id="Pou-wT-9M4"/>
-                                        </connections>
-                                    </button>
-                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="dZ1-Ac-Vk9">
-                                        <rect key="frame" x="0.0" y="132" width="345" height="50"/>
-                                        <constraints>
-                                            <constraint firstAttribute="height" constant="50" id="home-h3"/>
-                                        </constraints>
-                                        <state key="normal" title="Button"/>
-                                        <buttonConfiguration key="configuration" style="filled" title="Closure"/>
-                                        <connections>
-                                            <segue destination="CXB-rg-wqD" kind="show" id="JLE-BX-DX9"/>
-                                        </connections>
-                                    </button>
-                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Mgr-yp-0Oj">
-                                        <rect key="frame" x="0.0" y="198" width="345" height="50"/>
-                                        <constraints>
-                                            <constraint firstAttribute="height" constant="50" id="home-h4"/>
-                                        </constraints>
-                                        <state key="normal" title="Button"/>
-                                        <buttonConfiguration key="configuration" style="filled" title="Protocol"/>
-                                        <connections>
-                                            <segue destination="tN6-c5-i6u" kind="show" id="nLm-sY-jwx"/>
-                                        </connections>
-                                    </button>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="16" translatesAutoresizingMaskIntoConstraints="NO" id="home-stack">
+                                        <rect key="frame" x="24" y="24" width="345" height="776"/>
+                                        <subviews>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="2bp-zr-M2k">
+                                                <rect key="frame" x="0.0" y="0.0" width="345" height="50"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="50" id="home-h1"/>
+                                                </constraints>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="Class &amp; Struct"/>
+                                                <connections>
+                                                    <segue destination="BYZ-38-t0r" kind="show" id="ka9-ST-au4"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="b3t-wX-mET">
+                                                <rect key="frame" x="0.0" y="66" width="345" height="50"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="50" id="home-h2"/>
+                                                </constraints>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="ARC"/>
+                                                <connections>
+                                                    <segue destination="hNs-xf-2va" kind="show" id="Pou-wT-9M4"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="dZ1-Ac-Vk9">
+                                                <rect key="frame" x="0.0" y="132" width="345" height="50"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="50" id="home-h3"/>
+                                                </constraints>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="Closure"/>
+                                                <connections>
+                                                    <segue destination="CXB-rg-wqD" kind="show" id="JLE-BX-DX9"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Mgr-yp-0Oj">
+                                                <rect key="frame" x="0.0" y="198" width="345" height="50"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="50" id="home-h4"/>
+                                                </constraints>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="Protocol"/>
+                                                <connections>
+                                                    <segue destination="tN6-c5-i6u" kind="show" id="nLm-sY-jwx"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ETW-q5-Qd2">
+                                                <rect key="frame" x="0.0" y="264" width="345" height="50"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="50" id="RVn-g6-k0e"/>
+                                                </constraints>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="CodableJSON"/>
+                                                <connections>
+                                                    <segue destination="Hb2-Au-Agu" kind="show" id="NOE-Zi-B5H"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Qkz-34-5eh">
+                                                <rect key="frame" x="0.0" y="330" width="345" height="50"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="50" id="YCB-eX-MZQ"/>
+                                                </constraints>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="Network"/>
+                                                <connections>
+                                                    <segue destination="EXq-W0-qKK" kind="show" id="8Nv-5M-9Zm"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="X5K-fB-0EL">
+                                                <rect key="frame" x="0.0" y="396" width="345" height="50"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="50" id="RlA-rY-bv0"/>
+                                                </constraints>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="TableView"/>
+                                                <connections>
+                                                    <segue destination="d9p-RI-64u" kind="show" id="rMj-mj-kk4"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="1bt-2N-wuZ">
+                                                <rect key="frame" x="0.0" y="462" width="345" height="50"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="50" id="5iB-nX-SAU"/>
+                                                </constraints>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="UserDefaults"/>
+                                                <connections>
+                                                    <segue destination="mNo-gl-afw" kind="show" id="Cek-Q8-18m"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="K3d-Q7-DQ6">
+                                                <rect key="frame" x="0.0" y="528" width="345" height="50"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="50" id="e3h-oV-alx"/>
+                                                </constraints>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="NotificationCenter"/>
+                                                <connections>
+                                                    <segue destination="24Q-rg-1vr" kind="show" id="Bl0-Mo-r2p"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="cQe-xR-wat">
+                                                <rect key="frame" x="0.0" y="594" width="345" height="50"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="50" id="Cni-pa-3ig"/>
+                                                </constraints>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="Timer"/>
+                                                <connections>
+                                                    <segue destination="7X3-7T-jCW" kind="show" id="qbY-WA-23E"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gJq-ei-tVu" userLabel="Alert">
+                                                <rect key="frame" x="0.0" y="660" width="345" height="50"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="50" id="edc-8Q-fiy"/>
+                                                </constraints>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="Alert"/>
+                                                <connections>
+                                                    <segue destination="r55-J5-htN" kind="show" id="3XV-u8-BAr"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Hgf-Lk-i0h" userLabel="Alert">
+                                                <rect key="frame" x="0.0" y="726" width="345" height="50"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="50" id="MlF-lL-F86"/>
+                                                </constraints>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="DispatchQueue"/>
+                                                <connections>
+                                                    <segue destination="ROT-LF-vPp" kind="show" id="z2L-Ur-PWd"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
                                 </subviews>
-                            </stackView>
+                                <constraints>
+                                    <constraint firstItem="home-stack" firstAttribute="top" secondItem="home-scroll" secondAttribute="top" constant="24" id="home-sc1"/>
+                                    <constraint firstItem="home-stack" firstAttribute="leading" secondItem="home-scroll" secondAttribute="leading" constant="24" id="home-sc2"/>
+                                    <constraint firstAttribute="trailing" secondItem="home-stack" secondAttribute="trailing" constant="24" id="home-sc3"/>
+                                    <constraint firstAttribute="bottom" secondItem="home-stack" secondAttribute="bottom" constant="24" id="home-sc4"/>
+                                    <constraint firstItem="home-stack" firstAttribute="width" secondItem="home-scroll" secondAttribute="width" constant="-48" id="home-sc5"/>
+                                </constraints>
+                            </scrollView>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="Tdh-ZP-58f"/>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                         <constraints>
-                            <constraint firstItem="home-stack" firstAttribute="leading" secondItem="Tdh-ZP-58f" secondAttribute="leading" constant="24" id="home-c1"/>
-                            <constraint firstItem="Tdh-ZP-58f" firstAttribute="trailing" secondItem="home-stack" secondAttribute="trailing" constant="24" id="home-c2"/>
-                            <constraint firstItem="home-stack" firstAttribute="centerY" secondItem="Tdh-ZP-58f" secondAttribute="centerY" id="home-c3"/>
+                            <constraint firstItem="home-scroll" firstAttribute="top" secondItem="Tdh-ZP-58f" secondAttribute="top" id="home-c1"/>
+                            <constraint firstItem="home-scroll" firstAttribute="leading" secondItem="Tdh-ZP-58f" secondAttribute="leading" id="home-c2"/>
+                            <constraint firstItem="Tdh-ZP-58f" firstAttribute="trailing" secondItem="home-scroll" secondAttribute="trailing" id="home-c3"/>
+                            <constraint firstItem="Tdh-ZP-58f" firstAttribute="bottom" secondItem="home-scroll" secondAttribute="bottom" id="home-c4"/>
                         </constraints>
                     </view>
                     <navigationItem key="navigationItem" title="Swift 練習" id="CwZ-2F-CU0"/>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="CBT-Xx-kYW" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="-1055.7251908396945" y="134.50704225352112"/>
+            <point key="canvasLocation" x="-676" y="135"/>
         </scene>
         <!--Closure-->
         <scene sceneID="Xta-mL-mRt">
@@ -173,7 +274,7 @@
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="ZpC-2m-E2z" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="-286" y="903"/>
+            <point key="canvasLocation" x="-317" y="903"/>
         </scene>
         <!--Protocol-->
         <scene sceneID="4y7-iw-1eb">
@@ -246,7 +347,348 @@
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="mNG-zd-6J1" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="542.74809160305347" y="902.8169014084508"/>
+            <point key="canvasLocation" x="463" y="903"/>
+        </scene>
+        <!--CodableJSON-->
+        <scene sceneID="GSN-ux-FD3">
+            <objects>
+                <viewController id="Hb2-Au-Agu" customClass="CodableViewController" customModule="SwiftPractice" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="fSz-Y0-qUp">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="51" translatesAutoresizingMaskIntoConstraints="NO" id="Q5i-4M-sdL">
+                                <rect key="frame" x="24" y="268.66666666666669" width="345" height="419.00000000000006"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Name :" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Txu-WT-AeO">
+                                        <rect key="frame" x="0.0" y="0.0" width="345" height="20.333333333333332"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Age :" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Mf9-NM-OXZ">
+                                        <rect key="frame" x="0.0" y="71.333333333333314" width="345" height="20.333333333333329"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="result :" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hMC-WF-b1J">
+                                        <rect key="frame" x="0.0" y="142.66666666666663" width="345" height="20.333333333333343"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="wwe-fy-EpH">
+                                        <rect key="frame" x="0.0" y="214" width="345" height="34.333333333333343"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="filled" title="Decode User"/>
+                                        <connections>
+                                            <action selector="didTapDecode:" destination="Hb2-Au-Agu" eventType="touchUpInside" id="zDB-vv-FZ2"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="I4J-fo-DZN">
+                                        <rect key="frame" x="0.0" y="299.33333333333331" width="345" height="34.333333333333314"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="filled" title="Encode User"/>
+                                        <connections>
+                                            <action selector="didTapEncode:" destination="Hb2-Au-Agu" eventType="touchUpInside" id="LJy-7p-emu"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="f9v-Is-BE2">
+                                        <rect key="frame" x="0.0" y="384.66666666666669" width="345" height="34.333333333333314"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="filled" title="Decode Users"/>
+                                        <connections>
+                                            <action selector="didTapDecodeUsers:" destination="Hb2-Au-Agu" eventType="touchUpInside" id="tjs-o3-KEB"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Tfd-co-sa6"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="Tfd-co-sa6" firstAttribute="trailing" secondItem="Q5i-4M-sdL" secondAttribute="trailing" constant="24" id="KpU-tF-stF"/>
+                            <constraint firstItem="Q5i-4M-sdL" firstAttribute="centerY" secondItem="Tfd-co-sa6" secondAttribute="centerY" id="S1N-hh-SUY"/>
+                            <constraint firstItem="Q5i-4M-sdL" firstAttribute="leading" secondItem="Tfd-co-sa6" secondAttribute="leading" constant="24" id="u1Y-Fa-ZFQ"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="CodableJSON" id="mZQ-Nr-vnv"/>
+                    <connections>
+                        <outlet property="ageLabel" destination="Mf9-NM-OXZ" id="crQ-6v-foK"/>
+                        <outlet property="nameLabel" destination="Txu-WT-AeO" id="13V-Mk-HOf"/>
+                        <outlet property="resultLabel" destination="hMC-WF-b1J" id="qfx-4J-b31"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Fwg-sT-695" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1233" y="903"/>
+        </scene>
+        <!--Alert-->
+        <scene sceneID="Na6-KZ-Mkd">
+            <objects>
+                <viewController id="r55-J5-htN" customClass="AlertViewController" customModule="SwiftPractice" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="hRf-np-i6P">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="bha-UQ-3K1">
+                                <rect key="frame" x="24" y="401" width="345" height="50"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="顯示Alert"/>
+                                <connections>
+                                    <action selector="didTapAlert:" destination="r55-J5-htN" eventType="touchUpInside" id="pDE-Ns-sSx"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="tzm-JW-H3C"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <navigationItem key="navigationItem" title="Alert" id="dZc-wF-Dg0"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="pbu-CP-XPQ" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="6303" y="903"/>
+        </scene>
+        <!--Network-->
+        <scene sceneID="CnB-Ak-HlH">
+            <objects>
+                <viewController id="EXq-W0-qKK" customClass="NetworkViewController" customModule="SwiftPractice" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="L5c-fX-cf2">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="16" translatesAutoresizingMaskIntoConstraints="NO" id="network-stack">
+                                <rect key="frame" x="24" y="196" width="345" height="166"/>
+                                <subviews>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="cWE-Uz-euZ">
+                                        <rect key="frame" x="0.0" y="0.0" width="345" height="50"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="50" id="net-h1"/>
+                                        </constraints>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="filled" title="抓取資料"/>
+                                        <connections>
+                                            <action selector="didTapGetUsers:" destination="EXq-W0-qKK" eventType="touchUpInside" id="rHc-iV-VGm"/>
+                                        </connections>
+                                    </button>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="結果會顯示在這裡" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="qBx-tH-NyG">
+                                        <rect key="frame" x="0.0" y="66" width="345" height="100"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="100" id="net-lh"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="16G-Uf-4nJ"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="network-stack" firstAttribute="top" secondItem="16G-Uf-4nJ" secondAttribute="top" constant="24" id="net-c1"/>
+                            <constraint firstItem="network-stack" firstAttribute="leading" secondItem="16G-Uf-4nJ" secondAttribute="leading" constant="24" id="net-c2"/>
+                            <constraint firstItem="16G-Uf-4nJ" firstAttribute="trailing" secondItem="network-stack" secondAttribute="trailing" constant="24" id="net-c3"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Network" id="xOb-Pj-XjY"/>
+                    <connections>
+                        <outlet property="resultLabel" destination="qBx-tH-NyG" id="cao-gq-eUI"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="gbe-iq-rQS" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2020.6106870229007" y="902.8169014084508"/>
+        </scene>
+        <!--TableView-->
+        <scene sceneID="7Lc-mg-iYB">
+            <objects>
+                <viewController id="d9p-RI-64u" customClass="TableViewController" customModule="SwiftPractice" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="3b9-bv-wi4">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="insetGrouped" separatorStyle="default" rowHeight="56" estimatedRowHeight="56" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="cSN-YO-05S">
+                                <rect key="frame" x="0.0" y="172" width="393" height="612"/>
+                                <color key="backgroundColor" systemColor="systemGroupedBackgroundColor"/>
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" accessoryType="disclosureIndicator" indentationWidth="10" reuseIdentifier="FruitCell" textLabel="fruit-cell-label" style="IBUITableViewCellStyleDefault" id="P6a-0P-cel">
+                                        <rect key="frame" x="20" y="55.333332061767578" width="353" height="56"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="P6a-0P-cel" id="5Ky-HR-DIz">
+                                            <rect key="frame" x="0.0" y="0.0" width="322.66666666666669" height="56"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <label opaque="NO" multipleTouchEnabled="YES" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="Title" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="fruit-cell-label">
+                                                    <rect key="frame" x="16" y="0.0" width="298.66666666666669" height="56"/>
+                                                    <autoresizingMask key="autoresizingMask"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                    <nil key="textColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                            </subviews>
+                                        </tableViewCellContentView>
+                                    </tableViewCell>
+                                </prototypes>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="8e4-U6-9vF"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="8e4-U6-9vF" firstAttribute="trailing" secondItem="cSN-YO-05S" secondAttribute="trailing" id="4ud-Nj-7ne"/>
+                            <constraint firstItem="cSN-YO-05S" firstAttribute="leading" secondItem="8e4-U6-9vF" secondAttribute="leading" id="Bka-CM-hv3"/>
+                            <constraint firstItem="cSN-YO-05S" firstAttribute="top" secondItem="8e4-U6-9vF" secondAttribute="top" id="daJ-mq-UOL"/>
+                            <constraint firstItem="8e4-U6-9vF" firstAttribute="bottom" secondItem="cSN-YO-05S" secondAttribute="bottom" id="s95-k2-6E3"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="TableView" id="BZh-y6-8Pc"/>
+                    <connections>
+                        <outlet property="tableView" destination="cSN-YO-05S" id="8Z8-kd-MUd"/>
+                        <segue destination="W1a-OP-nyi" kind="show" identifier="FruitDetail" id="yz8-Xo-6RF"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="n7h-5T-d2c" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2820.6106870229005" y="902.8169014084508"/>
+        </scene>
+        <!--UserDefaults-->
+        <scene sceneID="tXN-Zi-d1u">
+            <objects>
+                <viewController id="mNo-gl-afw" customClass="UserDefaultsViewController" customModule="SwiftPractice" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="ewQ-RN-p86">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="16" translatesAutoresizingMaskIntoConstraints="NO" id="ud-stack">
+                                <rect key="frame" x="24" y="196" width="345" height="176"/>
+                                <subviews>
+                                    <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="請輸入名字" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="mAe-am-PYS">
+                                        <rect key="frame" x="0.0" y="0.0" width="345" height="44"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="44" id="ud-tf-h"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                        <textInputTraits key="textInputTraits" autocapitalizationType="words" returnKeyType="done"/>
+                                    </textField>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Lds-Os-mgG">
+                                        <rect key="frame" x="0.0" y="60" width="345" height="50"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="50" id="ud-btn-h"/>
+                                        </constraints>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="filled" title="儲存"/>
+                                        <connections>
+                                            <action selector="didTapSave:" destination="mNo-gl-afw" eventType="touchUpInside" id="GIY-eg-duF"/>
+                                        </connections>
+                                    </button>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="儲存的名字會顯示在這裡" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="9vJ-ya-nbf">
+                                        <rect key="frame" x="0.0" y="126" width="345" height="50"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="50" id="ud-lh"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="opA-Ok-tK5"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="ud-stack" firstAttribute="top" secondItem="opA-Ok-tK5" secondAttribute="top" constant="24" id="ud-c1"/>
+                            <constraint firstItem="ud-stack" firstAttribute="leading" secondItem="opA-Ok-tK5" secondAttribute="leading" constant="24" id="ud-c2"/>
+                            <constraint firstItem="opA-Ok-tK5" firstAttribute="trailing" secondItem="ud-stack" secondAttribute="trailing" constant="24" id="ud-c3"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="UserDefaults" id="bxB-Kt-p7T"/>
+                    <connections>
+                        <outlet property="nameTextField" destination="mAe-am-PYS" id="P4i-xZ-JV5"/>
+                        <outlet property="resultLabel" destination="9vJ-ya-nbf" id="y2g-yQ-5qF"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="I3d-jU-34w" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3645" y="911"/>
+        </scene>
+        <!--發送頁-->
+        <scene sceneID="UWA-BB-Hga">
+            <objects>
+                <viewController id="gBd-PY-dku" customClass="NotificationViewController" customModule="SwiftPractice" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="wuT-H6-pG3">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="16" translatesAutoresizingMaskIntoConstraints="NO" id="nc-send-stack">
+                                <rect key="frame" x="24" y="436" width="345" height="84"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="按下按鈕後，底下的接收頁會收到通知" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="nc-send-hint">
+                                        <rect key="frame" x="0.0" y="0.0" width="345" height="18"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                        <color key="textColor" systemColor="secondaryLabelColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="fXw-V0-tah">
+                                        <rect key="frame" x="0.0" y="34" width="345" height="50"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="50" id="nc-send-h"/>
+                                        </constraints>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="filled" title="發送通知"/>
+                                        <connections>
+                                            <action selector="didTapSend:" destination="gBd-PY-dku" eventType="touchUpInside" id="xYu-SM-DUZ"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="uFq-mv-cZk"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="nc-send-stack" firstAttribute="leading" secondItem="uFq-mv-cZk" secondAttribute="leading" constant="24" id="nc-send-c1"/>
+                            <constraint firstItem="uFq-mv-cZk" firstAttribute="trailing" secondItem="nc-send-stack" secondAttribute="trailing" constant="24" id="nc-send-c2"/>
+                            <constraint firstItem="nc-send-stack" firstAttribute="centerY" secondItem="uFq-mv-cZk" secondAttribute="centerY" id="nc-send-c3"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="發送頁" id="Yjc-I0-SjL"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="HZH-A1-5QP" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="4511" y="1686"/>
+        </scene>
+        <!--水果詳情-->
+        <scene sceneID="iSN-Yn-wQI">
+            <objects>
+                <viewController id="W1a-OP-nyi" customClass="FruitDetailViewController" customModule="SwiftPractice" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="x67-05-rCY">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="水果名稱" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="1nR-Ff-jna">
+                                <rect key="frame" x="24" y="457.66666666666669" width="345" height="40.666666666666686"/>
+                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="34"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="v32-Fy-F3j"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="1nR-Ff-jna" firstAttribute="leading" secondItem="v32-Fy-F3j" secondAttribute="leading" constant="24" id="fd-c1"/>
+                            <constraint firstItem="v32-Fy-F3j" firstAttribute="trailing" secondItem="1nR-Ff-jna" secondAttribute="trailing" constant="24" id="fd-c2"/>
+                            <constraint firstItem="1nR-Ff-jna" firstAttribute="centerY" secondItem="v32-Fy-F3j" secondAttribute="centerY" id="fd-c3"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="水果詳情" id="VR8-WD-fqr"/>
+                    <connections>
+                        <outlet property="fruitLabel" destination="1nR-Ff-jna" id="8Aj-qt-j0N"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="xpj-eS-EKb" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2821" y="1686"/>
         </scene>
         <!--Second View Controller-->
         <scene sceneID="2KJ-13-wQz">
@@ -273,7 +715,7 @@
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="X8P-0s-SHU" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="1511" y="903"/>
+            <point key="canvasLocation" x="543" y="1686"/>
         </scene>
         <!--ARC-->
         <scene sceneID="8Ct-6q-aSp">
@@ -446,7 +888,144 @@
                 </navigationController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="rzP-Di-J23" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="-1982.4427480916038" y="134.50704225352112"/>
+            <point key="canvasLocation" x="-1785" y="135"/>
+        </scene>
+        <!--接收頁-->
+        <scene sceneID="vh1-58-ETY">
+            <objects>
+                <viewController id="24Q-rg-1vr" customClass="NotificationReceiverViewController" customModule="SwiftPractice" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="inB-m6-tTM">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="24" translatesAutoresizingMaskIntoConstraints="NO" id="nc-recv-stack">
+                                <rect key="frame" x="24" y="403.33333333333331" width="345" height="149.66666666666669"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="等待通知..." textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="RxJ-XA-9Gj">
+                                        <rect key="frame" x="0.0" y="0.0" width="345" height="33.666666666666664"/>
+                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="28"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="先註冊監聽，再去發送頁按按鈕，回來就能看到結果" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="nc-recv-hint">
+                                        <rect key="frame" x="0.0" y="57.666666666666686" width="345" height="18"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                        <color key="textColor" systemColor="secondaryLabelColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="nc-go-send-btn">
+                                        <rect key="frame" x="0.0" y="99.666666666666686" width="345" height="50"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="50" id="nc-recv-h"/>
+                                        </constraints>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="filled" title="前往發送頁"/>
+                                        <connections>
+                                            <segue destination="gBd-PY-dku" kind="show" id="nc-to-send"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="UTf-HT-MTd"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="nc-recv-stack" firstAttribute="leading" secondItem="UTf-HT-MTd" secondAttribute="leading" constant="24" id="nc-recv-c1"/>
+                            <constraint firstItem="UTf-HT-MTd" firstAttribute="trailing" secondItem="nc-recv-stack" secondAttribute="trailing" constant="24" id="nc-recv-c2"/>
+                            <constraint firstItem="nc-recv-stack" firstAttribute="centerY" secondItem="UTf-HT-MTd" secondAttribute="centerY" id="nc-recv-c3"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="接收頁" id="nc-recv-nav"/>
+                    <connections>
+                        <outlet property="messageLabel" destination="RxJ-XA-9Gj" id="fJe-jM-AYa"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="LEJ-hf-EjD" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="4541" y="911"/>
+        </scene>
+        <!--Timer-->
+        <scene sceneID="AKt-pU-HCw">
+            <objects>
+                <viewController id="7X3-7T-jCW" customClass="TimerViewController" customModule="SwiftPractice" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="fKu-ol-xJ3">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="7Kw-Pl-X9Y">
+                                <rect key="frame" x="24" y="449" width="345" height="50"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="開始計時"/>
+                                <connections>
+                                    <action selector="didTapStart:" destination="7X3-7T-jCW" eventType="touchUpInside" id="bp6-C0-WcM"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="0" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="dC6-e7-KgC">
+                                <rect key="frame" x="24" y="323" width="345" height="33.666666666666742"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="28"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="OWx-v0-dK3">
+                                <rect key="frame" x="24" y="534" width="345" height="50"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="停止計時"/>
+                                <connections>
+                                    <action selector="didTapStop:" destination="7X3-7T-jCW" eventType="touchUpInside" id="9qE-nD-9o0"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="vLw-cZ-kbH"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <navigationItem key="navigationItem" title="Timer" id="8lz-bN-BFy"/>
+                    <connections>
+                        <outlet property="timerLabel" destination="dC6-e7-KgC" id="BeD-bl-0DZ"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="X6z-FD-E7d" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="5370" y="903"/>
+        </scene>
+        <!--DispatchQueue-->
+        <scene sceneID="Z4G-xC-zNe">
+            <objects>
+                <viewController id="ROT-LF-vPp" customClass="DispatchQueueViewController" customModule="SwiftPractice" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Kfr-CO-l3j">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="顯示結果" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="fSY-8i-0R2">
+                                <rect key="frame" x="24" y="313" width="345" height="33.666666666666742"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="28"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Epk-Lk-3Xg">
+                                <rect key="frame" x="24" y="479" width="345" height="50"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="執行"/>
+                                <connections>
+                                    <action selector="didTapRun:" destination="ROT-LF-vPp" eventType="touchUpInside" id="MOz-O2-Wmd"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="SHE-m9-58G"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <navigationItem key="navigationItem" title="DispatchQueue" id="3fd-Nz-x16"/>
+                    <connections>
+                        <outlet property="resultLabel" destination="fSY-8i-0R2" id="YQq-7C-57y"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkd-TD-33S" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="7120" y="911"/>
         </scene>
     </scenes>
     <resources>
@@ -455,6 +1034,9 @@
         </systemColor>
         <systemColor name="systemBackgroundColor">
             <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemGroupedBackgroundColor">
+            <color red="0.94901960780000005" green="0.94901960780000005" blue="0.96862745100000003" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
         </systemColor>
     </resources>
 </document>
